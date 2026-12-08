@@ -1,0 +1,17 @@
+{
+  "name": "Yuzuha Mobile",
+  "description": "Custom background theme for Revenge / Vendetta",
+  "authors": [
+    {
+      "name": "jasperc586-cmyk"
+    }
+  ],
+  "semanticColors": {},
+  "rawColors": {},
+  "background": {
+    "url": "https://raw.githubusercontent.com/jasperc586-cmyk/yuzuha/main/image.png",
+    "alpha": 0.45,
+    "blur": 0
+  },
+  "spec": 2
+}
