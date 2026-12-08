@@ -8,28 +8,28 @@
   ],
   "semanticColors": {
     "BG_BASE_PRIMARY": [
-      "#00000099",
-      "#ffffff99"
-    ],
-    "BG_BASE_SECONDARY": [
       "#000000b3",
       "#ffffffb3"
     ],
-    "BG_BASE_TERTIARY": [
+    "BG_BASE_SECONDARY": [
       "#000000cc",
       "#ffffffcc"
     ],
-    "BACKGROUND_PRIMARY": [
-      "#00000099",
-      "#ffffff99"
+    "BG_BASE_TERTIARY": [
+      "#000000d9",
+      "#ffffffd9"
     ],
-    "BACKGROUND_SECONDARY": [
+    "BACKGROUND_PRIMARY": [
       "#000000b3",
       "#ffffffb3"
     ],
+    "BACKGROUND_SECONDARY": [
+      "#000000cc",
+      "#ffffffcc"
+    ],
     "CHAT_BACKGROUND": [
-      "#0000008c",
-      "#0000008c"
+      "#000000bf",
+      "#000000bf"
     ]
   },
   "rawColors": {},
