@@ -6,11 +6,32 @@
       "name": "jasperc586-cmyk"
     }
   ],
-  "semanticColors": {},
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#00000088",
+      "#ffffff88"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#00000099",
+      "#ffffff99"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#000000aa",
+      "#ffffffaa"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#000000bb",
+      "#ffffffbb"
+    ],
+    "CHAT_BACKGROUND": [
+      "#00000066",
+      "#ffffff66"
+    ]
+  },
   "rawColors": {},
   "background": {
     "url": "https://raw.githubusercontent.com/jasperc586-cmyk/yuzuha/main/image.png",
-    "alpha": 0.45,
+    "alpha": 0.85,
     "blur": 0
   },
   "spec": 2
