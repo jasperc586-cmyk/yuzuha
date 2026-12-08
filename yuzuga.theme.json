@@ -1,0 +1,42 @@
+{
+  "name": "Yuzuha Mobile Light",
+  "description": "Custom background theme for Revenge / Vendetta",
+  "authors": [
+    {
+      "name": "jasperc586-cmyk"
+    }
+  ],
+  "semanticColors": {
+    "BG_BASE_PRIMARY": [
+      "#000000b3",
+      "#ffffffb3"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#000000cc",
+      "#ffffffcc"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#000000d9",
+      "#ffffffd9"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#000000b3",
+      "#ffffffb3"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#000000cc",
+      "#ffffffcc"
+    ],
+    "CHAT_BACKGROUND": [
+      "#000000bf",
+      "#000000bf"
+    ]
+  },
+  "rawColors": {},
+  "background": {
+    "url": "https://raw.githubusercontent.com/jasperc586-cmyk/yuzuha/main/Yuzua_Source_Nigo.jpg",
+    "alpha": 0.2,
+    "blur": 0
+  },
+  "spec": 2
+}
