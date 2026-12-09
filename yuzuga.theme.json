@@ -1,6 +1,6 @@
 {
-  "name": "Yuzuha Mobile Light",
-  "description": "Custom background theme for Revenge / Vendetta",
+  "name": "Yuzuha Material Glass",
+  "description": "Material You inspired translucent theme with custom background for Revenge / Vendetta",
   "authors": [
     {
       "name": "jasperc586-cmyk"
@@ -8,34 +8,192 @@
   ],
   "semanticColors": {
     "BG_BASE_PRIMARY": [
-      "#000000b3",
-      "#ffffffb3"
+      "#18141799",
+      "#fdf8fa99"
     ],
     "BG_BASE_SECONDARY": [
-      "#000000cc",
-      "#ffffffcc"
+      "#201a1e8c",
+      "#f6eef28c"
     ],
     "BG_BASE_TERTIARY": [
-      "#000000d9",
-      "#ffffffd9"
+      "#28212580",
+      "#efe4ea80"
     ],
     "BACKGROUND_PRIMARY": [
-      "#000000b3",
-      "#ffffffb3"
+      "#18141799",
+      "#fdf8fa99"
     ],
     "BACKGROUND_SECONDARY": [
-      "#000000cc",
-      "#ffffffcc"
+      "#201a1e8c",
+      "#f6eef28c"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#241d218c",
+      "#ebe0e68c"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#14101380",
+      "#e5d9e080"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#1814178c",
+      "#fdf8fa8c"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#201a1e80",
+      "#f6eef280"
     ],
     "CHAT_BACKGROUND": [
-      "#000000bf",
-      "#000000bf"
+      "#14101366",
+      "#fdf8fa66"
+    ],
+    "CHAT_INPUT_BACKGROUND": [
+      "#2a222799",
+      "#efe4ea99"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#2a222799",
+      "#efe4ea99"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#2a222799",
+      "#efe4ea99"
+    ],
+    "MOBILE_CHATINPUT_BACKGROUND_DEFAULT": [
+      "#2a222799",
+      "#efe4ea99"
+    ],
+    "MOBILE_CHATINPUT_BACKGROUND_ACTIVE": [
+      "#342a30b3",
+      "#e6d8e0b3"
+    ],
+    "MOBILE_CHATINPUT_BORDER_DEFAULT": [
+      "#f4c6d71f",
+      "#7d4a5e1f"
+    ],
+    "MOBILE_CHATINPUT_BORDER_ACTIVE": [
+      "#f4c6d74d",
+      "#7d4a5e4d"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#241d2199",
+      "#f6eef299"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#2d242999",
+      "#efe4ea99"
+    ],
+    "EMBED_BACKGROUND": [
+      "#241d21a6",
+      "#f2e8edcc"
+    ],
+    "MOBILE_EMBED_BACKGROUND_DEFAULT": [
+      "#241d21a6",
+      "#f2e8edcc"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#2b2328cc",
+      "#f7eff3cc"
+    ],
+    "MODAL_BACKGROUND": [
+      "#241d21cc",
+      "#f7eff3cc"
+    ],
+    "MOBILE_ACTIONSHEET_BACKGROUND": [
+      "#241d21cc",
+      "#f7eff3cc"
+    ],
+    "HEADER_PRIMARY": [
+      "#f7eaef",
+      "#261b20"
+    ],
+    "HEADER_SECONDARY": [
+      "#d5bfc8",
+      "#5c4851"
+    ],
+    "TEXT_PRIMARY": [
+      "#f5e8ed",
+      "#261b20"
+    ],
+    "TEXT_NORMAL": [
+      "#eddde4",
+      "#2f2228"
+    ],
+    "TEXT_MUTED": [
+      "#b59ca7",
+      "#755f69"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#eddde4",
+      "#2f2228"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#f6a6c1",
+      "#9e4265"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#d8c2cb",
+      "#59454e"
+    ],
+    "BORDER_FAINT": [
+      "#f4c6d714",
+      "#7d4a5e14"
+    ],
+    "BORDER_SUBTLE": [
+      "#f4c6d724",
+      "#7d4a5e24"
     ]
   },
-  "rawColors": {},
+  "rawColors": {
+    "BRAND_200": "#fad2e0",
+    "BRAND_300": "#f7b5cd",
+    "BRAND_360": "#f497b8",
+    "BRAND_400": "#f07ba5",
+    "BRAND_430": "#e86896",
+    "BRAND_460": "#df5788",
+    "BRAND_500": "#d6497b",
+    "BRAND_530": "#c43d6d",
+    "BRAND_560": "#b03360",
+    "BRAND_600": "#992952",
+    "PLUM_1": "#f7eaef",
+    "PLUM_3": "#e5cfd8",
+    "PLUM_4": "#f2e1e8",
+    "PLUM_6": "#edd8e1",
+    "PLUM_9": "#bfa8b2",
+    "PLUM_10": "#a68e99",
+    "PLUM_11": "#8c747f",
+    "PLUM_13": "#d5bfc8",
+    "PLUM_15": "#6e5862",
+    "PLUM_16": "#261f2380",
+    "PLUM_17": "#221b1f80",
+    "PLUM_18": "#1e181b80",
+    "PLUM_19": "#1b151880",
+    "PLUM_20": "#18131680",
+    "PLUM_21": "#15101380",
+    "PLUM_22": "#130e1180",
+    "PLUM_24": "#100c0e80",
+    "PLUM_25": "#0d0a0c80",
+    "PRIMARY_100": "#f7eaef",
+    "PRIMARY_200": "#eddde4",
+    "PRIMARY_300": "#d5bfc8",
+    "PRIMARY_330": "#c9b0bb",
+    "PRIMARY_360": "#b59ca7",
+    "PRIMARY_400": "#9c828e",
+    "PRIMARY_460": "#59464f",
+    "PRIMARY_500": "#47373f",
+    "PRIMARY_530": "#3d2f36",
+    "PRIMARY_600": "#241d218c",
+    "PRIMARY_630": "#201a1e8c",
+    "PRIMARY_645": "#1d171b8c",
+    "PRIMARY_660": "#1a14188c",
+    "PRIMARY_700": "#1510138c",
+    "PRIMARY_730": "#120e108c",
+    "PRIMARY_800": "#0f0b0d8c",
+    "WHITE_500": "#f7eaef"
+  },
   "background": {
     "url": "https://raw.githubusercontent.com/jasperc586-cmyk/yuzuha/main/Yuzua_Source_Nigo.jpg",
-    "alpha": 0.2,
+    "alpha": 0.25,
     "blur": 0
   },
   "spec": 2
