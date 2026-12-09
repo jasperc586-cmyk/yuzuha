@@ -8,134 +8,34 @@
   ],
   "semanticColors": {
     "BG_BASE_PRIMARY": [
-      "#0000004d",
-      "#ffffff4d"
+      "#000000b3",
+      "#ffffffb3"
     ],
     "BG_BASE_SECONDARY": [
-      "#00000040",
-      "#ffffff40"
+      "#000000cc",
+      "#ffffffcc"
     ],
     "BG_BASE_TERTIARY": [
-      "#00000040",
-      "#ffffff40"
+      "#000000d9",
+      "#ffffffd9"
     ],
     "BACKGROUND_PRIMARY": [
-      "#0000004d",
-      "#ffffff4d"
+      "#000000b3",
+      "#ffffffb3"
     ],
     "BACKGROUND_SECONDARY": [
-      "#00000040",
-      "#ffffff40"
-    ],
-    "BACKGROUND_SECONDARY_ALT": [
-      "#00000040",
-      "#ffffff40"
-    ],
-    "BACKGROUND_TERTIARY": [
-      "#00000040",
-      "#ffffff40"
-    ],
-    "BACKGROUND_MOBILE_PRIMARY": [
-      "#00000040",
-      "#ffffff40"
-    ],
-    "BACKGROUND_MOBILE_SECONDARY": [
-      "#00000040",
-      "#ffffff40"
-    ],
-    "HEADER_BAR_BACKGROUND": [
-      "#00000040",
-      "#ffffff40"
-    ],
-    "MOBILE_HEADER_BACKGROUND": [
-      "#00000040",
-      "#ffffff40"
-    ],
-    "NAVIGATION_BACKGROUND": [
-      "#00000040",
-      "#ffffff40"
-    ],
-    "REDESIGN_HEADER_BACKGROUND": [
-      "#00000040",
-      "#ffffff40"
+      "#000000cc",
+      "#ffffffcc"
     ],
     "CHAT_BACKGROUND": [
-      "#00000040",
-      "#00000040"
-    ],
-    "CHAT_INPUT_BACKGROUND": [
-      "#00000059",
-      "#ffffff59"
-    ],
-    "CHANNELTEXTAREA_BACKGROUND": [
-      "#00000059",
-      "#ffffff59"
-    ],
-    "REDESIGN_CHAT_INPUT_BACKGROUND": [
-      "#00000059",
-      "#ffffff59"
-    ],
-    "MOBILE_CHATINPUT_BACKGROUND_DEFAULT": [
-      "#00000059",
-      "#ffffff59"
-    ],
-    "MOBILE_CHATINPUT_BACKGROUND_ACTIVE": [
-      "#00000066",
-      "#ffffff66"
-    ],
-    "MOBILE_CHATINPUT_BORDER_DEFAULT": [
-      "#ffffff1a",
-      "#0000001a"
-    ],
-    "MOBILE_CHATINPUT_BORDER_ACTIVE": [
-      "#ffffff33",
-      "#00000033"
-    ],
-    "CHAT_INPUT_ACTION_BUTTON_BACKGROUND": [
-      "#0000004d",
-      "#ffffff4d"
-    ],
-    "MOBILE_EMOJI_BUTTON_BACKGROUND": [
-      "#0000004d",
-      "#ffffff4d"
-    ],
-    "MOBILE_FLOATINGBAR_BACKGROUND": [
-      "#00000059",
-      "#ffffff59"
-    ],
-    "MOBILE_FLOATINGBAR_BACKGROUND_HIGHER": [
-      "#00000066",
-      "#ffffff66"
-    ],
-    "MOBILE_KEYBOARD_GAP_BACKGROUND": [
-      "#00000040",
-      "#ffffff40"
-    ],
-    "MOBILE_KEYBOARD_PANEL_BACKGROUND": [
-      "#00000040",
-      "#ffffff40"
-    ],
-    "TAB_BAR_BACKGROUND": [
-      "#00000040",
-      "#ffffff40"
-    ],
-    "MOBILE_SEARCHBAR_GRADIENT_BACKGROUND": [
-      "#00000040",
-      "#ffffff40"
-    ],
-    "MOBILE_GUILDBAR_ICON_BACKGROUND_DEFAULT": [
-      "#00000040",
-      "#ffffff40"
-    ],
-    "PANEL_BG": [
-      "#00000040",
-      "#ffffff40"
+      "#000000bf",
+      "#000000bf"
     ]
   },
   "rawColors": {},
   "background": {
     "url": "https://raw.githubusercontent.com/jasperc586-cmyk/yuzuha/main/Yuzua_Source_Nigo.jpg",
-    "alpha": 0.25,
+    "alpha": 0.2,
     "blur": 0
   },
   "spec": 2
