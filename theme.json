@@ -1,5 +1,5 @@
 {
-  "name": "Yuzuha Mobile",
+  "name": "Yuzuha Dard",
   "description": "Custom background theme for Revenge / Vendetta",
   "authors": [
     {
@@ -8,34 +8,212 @@
   ],
   "semanticColors": {
     "BG_BASE_PRIMARY": [
-      "#000000b3",
-      "#ffffffb3"
+      "#14151899",
+      "#f4f5f799"
     ],
     "BG_BASE_SECONDARY": [
-      "#000000cc",
-      "#ffffffcc"
+      "#1a1c208c",
+      "#e9ecf08c"
     ],
     "BG_BASE_TERTIARY": [
-      "#000000d9",
-      "#ffffffd9"
+      "#21242980",
+      "#dfe3e880"
     ],
     "BACKGROUND_PRIMARY": [
-      "#000000b3",
-      "#ffffffb3"
+      "#14151899",
+      "#f4f5f799"
     ],
     "BACKGROUND_SECONDARY": [
-      "#000000cc",
-      "#ffffffcc"
+      "#1a1c208c",
+      "#e9ecf08c"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#1e20258c",
+      "#d7dce38c"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#10111480",
+      "#cfd5dd80"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#1415188c",
+      "#f4f5f78c"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#1a1c2080",
+      "#e9ecf080"
+    ],
+    "BACKGROUND_BASE_LOW": [
+      "#1415184d",
+      "#f4f5f74d"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#14151833",
+      "#f4f5f733"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#1415181a",
+      "#f4f5f71a"
+    ],
+    "BG_BACKDROP": [
+      "#00000033",
+      "#00000033"
+    ],
+    "MOBILE_BACKGROUND_SCRIM_OPAQUE": [
+      "#00000033",
+      "#00000033"
     ],
     "CHAT_BACKGROUND": [
-      "#000000bf",
-      "#000000bf"
+      "#10111466",
+      "#f4f5f766"
+    ],
+    "CHAT_INPUT_BACKGROUND": [
+      "#23262c99",
+      "#dfe3e899"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#23262c99",
+      "#dfe3e899"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#23262c99",
+      "#dfe3e899"
+    ],
+    "MOBILE_CHATINPUT_BACKGROUND_DEFAULT": [
+      "#23262c99",
+      "#dfe3e899"
+    ],
+    "MOBILE_CHATINPUT_BACKGROUND_ACTIVE": [
+      "#2c3037b3",
+      "#d4d9e0b3"
+    ],
+    "MOBILE_CHATINPUT_BORDER_DEFAULT": [
+      "#f2b8cb1f",
+      "#47505c1f"
+    ],
+    "MOBILE_CHATINPUT_BORDER_ACTIVE": [
+      "#f2b8cb4d",
+      "#47505c4d"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#1e202599",
+      "#e9ecf099"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#26292f99",
+      "#dfe3e899"
+    ],
+    "EMBED_BACKGROUND": [
+      "#1e2025a6",
+      "#e2e6ebcc"
+    ],
+    "MOBILE_EMBED_BACKGROUND_DEFAULT": [
+      "#1e2025a6",
+      "#e2e6ebcc"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#24272dcc",
+      "#eef0f3cc"
+    ],
+    "MODAL_BACKGROUND": [
+      "#1e2025cc",
+      "#eef0f3cc"
+    ],
+    "MOBILE_ACTIONSHEET_BACKGROUND": [
+      "#1e2025cc",
+      "#eef0f3cc"
+    ],
+    "HEADER_PRIMARY": [
+      "#f1f3f6",
+      "#1b1e23"
+    ],
+    "HEADER_SECONDARY": [
+      "#bcc3ce",
+      "#4f5662"
+    ],
+    "TEXT_PRIMARY": [
+      "#eff1f5",
+      "#1b1e23"
+    ],
+    "TEXT_NORMAL": [
+      "#e2e6ed",
+      "#252930"
+    ],
+    "TEXT_MUTED": [
+      "#9da5b2",
+      "#646c78"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#e2e6ed",
+      "#252930"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#f39ab8",
+      "#a8385d"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#c5ccd6",
+      "#49505b"
+    ],
+    "BORDER_FAINT": [
+      "#f2b8cb14",
+      "#47505c14"
+    ],
+    "BORDER_SUBTLE": [
+      "#f2b8cb24",
+      "#47505c24"
     ]
   },
-  "rawColors": {},
+  "rawColors": {
+    "BRAND_200": "#fad0de",
+    "BRAND_300": "#f7b0c7",
+    "BRAND_360": "#f48eb0",
+    "BRAND_400": "#ef6e99",
+    "BRAND_430": "#e55887",
+    "BRAND_460": "#d84676",
+    "BRAND_500": "#c83868",
+    "BRAND_530": "#b32c59",
+    "BRAND_560": "#9c224b",
+    "BRAND_600": "#851a3e",
+    "PLUM_1": "#f1f3f6",
+    "PLUM_3": "#d5dbe3",
+    "PLUM_4": "#e6eaf0",
+    "PLUM_6": "#dde2e8",
+    "PLUM_9": "#aeb6c2",
+    "PLUM_10": "#949ca8",
+    "PLUM_11": "#78808c",
+    "PLUM_13": "#c5ccd6",
+    "PLUM_15": "#5d6470",
+    "PLUM_16": "#22252a80",
+    "PLUM_17": "#1e202580",
+    "PLUM_18": "#1a1c2180",
+    "PLUM_19": "#17191d80",
+    "PLUM_20": "#14161a80",
+    "PLUM_21": "#11131680",
+    "PLUM_22": "#0e101380",
+    "PLUM_24": "#0b0d0f80",
+    "PLUM_25": "#080a0c80",
+    "PRIMARY_100": "#f1f3f6",
+    "PRIMARY_200": "#e2e6ed",
+    "PRIMARY_300": "#c5ccd6",
+    "PRIMARY_330": "#b6bec9",
+    "PRIMARY_360": "#9da5b2",
+    "PRIMARY_400": "#838b98",
+    "PRIMARY_460": "#464c56",
+    "PRIMARY_500": "#383d46",
+    "PRIMARY_530": "#2f333b",
+    "PRIMARY_600": "#1e20258c",
+    "PRIMARY_630": "#1b1d228c",
+    "PRIMARY_645": "#181a1f8c",
+    "PRIMARY_660": "#15171c8c",
+    "PRIMARY_700": "#1113178c",
+    "PRIMARY_730": "#0e10138c",
+    "PRIMARY_800": "#0b0c0f8c",
+    "WHITE_500": "#f1f3f6"
+  },
   "background": {
     "url": "https://raw.githubusercontent.com/jasperc586-cmyk/yuzuha/main/IMG_20261201_010431.png",
-    "alpha": 0.2,
+    "alpha": 0.25,
     "blur": 0
   },
   "spec": 2
