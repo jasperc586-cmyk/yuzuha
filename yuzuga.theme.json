@@ -120,7 +120,7 @@
   "background": {
     "url": "https://raw.githubusercontent.com/jasperc586-cmyk/yuzuha/main/Yuzua_Source_Nigo.jpg",
     "alpha": 0.25,
-    "blur": 6
+    "blur": 0
   },
   "spec": 2
 }
